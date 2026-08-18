@@ -1,0 +1,458 @@
+/* =========================================================
+   ESTILOS GENERALES Y PALETA DE COLORES PASTEL
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f8f3;
+    color: #2e3d30;
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #3d6042;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+/* =========================================================
+   ENCABEZADO Y NAVEGACIÓN
+   ========================================================= */
+.encabezado {
+    background-color: #e2efe0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navegacion-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2d5a32;
+}
+
+/* Botón hamburguesa */
+.boton-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    color: #2d5a32;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    outline: none;
+}
+
+.menu-principal {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: #3d6042;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu-principal a:hover {
+    color: #6ba368;
+}
+
+/* =========================================================
+   SECCIÓN 1: INICIO (HERO)
+   ========================================================= */
+.seccion-hero {
+    padding: 50px 0;
+}
+
+.hero-grid {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-texto {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-texto h1 {
+    font-size: 2.8rem;
+    color: #2d5a32;
+    margin-bottom: 10px;
+}
+
+.frase-impacto {
+    font-style: italic;
+    color: #557a56;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.descripcion {
+    margin-bottom: 25px;
+}
+
+.boton-cta {
+    display: inline-block;
+    background-color: #7bb679;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.boton-cta:hover {
+    background-color: #669e64;
+    transform: scale(1.03);
+}
+
+.hero-imagen {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-imagen img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* =========================================================
+   ANÁLISIS ACADÉMICO
+   ========================================================= */
+.seccion-analisis {
+    background-color: #eaf3e8;
+    padding: 40px 0;
+}
+
+.grilla-analisis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.caja-analisis {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #7bb679;
+}
+
+.caja-analisis h3 {
+    color: #2d5a32;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+/* =========================================================
+   ELEMENTO INNOVADOR: MENÚ DESPLEGABLE INTERACTIVO
+   ========================================================= */
+.seccion-interactiva {
+    padding: 40px 0;
+}
+
+.caja-desplegable {
+    background-color: #d8ebd6;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.boton-desplegable {
+    background-color: #437046;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.boton-desplegable:hover {
+    background-color: #315333;
+    transform: scale(1.03);
+}
+
+.menu-desplegable-contenido {
+    list-style: none;
+    margin-top: 20px;
+    text-align: left;
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    transition: all 0.4s ease-in-out;
+    max-height: 300px;
+    opacity: 1;
+    overflow: hidden;
+}
+
+.oculto {
+    max-height: 0;
+    opacity: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 0;
+}
+
+.menu-desplegable-contenido li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* =========================================================
+   SECCIÓN 2: PROBLEMA
+   ========================================================= */
+.seccion-problema {
+    padding: 50px 0;
+}
+
+.contenido-problema {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-problema {
+    flex: 1;
+    min-width: 280px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.tarjeta-problema img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.texto-tarjeta {
+    padding: 20px;
+}
+
+/* =========================================================
+   SECCIÓN 3: SOLUCIÓN
+   ========================================================= */
+.seccion-solucion {
+    background-color: #eaf3e8;
+    padding: 50px 0;
+}
+
+.grilla-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-accion {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.tarjeta-accion:hover {
+    transform: translateY(-5px);
+}
+
+.icono {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* =========================================================
+   SECCIÓN 4: CARACTERÍSTICAS
+   ========================================================= */
+.seccion-caracteristicas {
+    padding: 50px 0;
+}
+
+.caracteristicas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.bloque-caracteristica {
+    background-color: #e2efe0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.imagen-banner img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* =========================================================
+   SECCIÓN 5: CONTACTO
+   ========================================================= */
+.seccion-contacto {
+    background-color: #eaf3e8;
+    padding: 50px 0;
+}
+
+.subtitulo-contacto {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.campo-form {
+    margin-bottom: 15px;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.campo-form input, 
+.campo-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.boton-enviar {
+    width: 100%;
+    background-color: #557a56;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.boton-enviar:hover {
+    background-color: #3e5e3f;
+    transform: scale(1.02);
+}
+
+.respuesta-oculta {
+    display: none;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.respuesta-exito {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.respuesta-error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* =========================================================
+   PIE DE PÁGINA
+   ========================================================= */
+.pie-pagina {
+    background-color: #2d5a32;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* =========================================================
+   DISEÑO RESPONSIVO (MÓVILES Y TABLETS) - CORREGIDO
+   ========================================================= */
+@media (max-width: 768px) {
+    .navegacion-flex {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    /* Muestra el botón de la hamburguesa a la derecha */
+    .boton-menu {
+        display: block;
+    }
+
+    .navegacion-nav {
+        width: 100%;
+    }
+
+    /* Oculta la lista del menú completamente cuando está cerrado */
+    .menu-principal {
+        display: none !important;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 15px 0 5px 0;
+        gap: 12px;
+        background-color: #e2efe0;
+        border-top: 1px solid #d0e2ce;
+        margin-top: 10px;
+    }
+
+    /* Muestra el menú cuando JavaScript le agrega la clase .activo */
+    .menu-principal.activo {
+        display: flex !important;
+    }
+
+    .hero-texto h1 {
+        font-size: 2.2rem;
+    }
+}
